@@ -1,5 +1,8 @@
 # mhxx-decomp
 
+[![Discord](https://img.shields.io/badge/Discord-Monster%20Hunter%20Decompilers-5865F2?logo=discord&logoColor=white)](https://discord.gg/cnmgaar4v)
+[![ByteMatch](https://img.shields.io/badge/ByteMatch-Progress-10b981)](https://bytematch.dev/LESISTIUS-MH/mhxx-decomp)
+
 An open-source, clean-room **matching C++ decompilation** project for **Monster Hunter XX (Double Cross)** on Nintendo 3DS (`CTR-P-AGQJ`, Update **v1.4.0**, title codename `Rabbit_R`).
 
 > **Legal / Clean-Room Policy:** This repository contains **zero** copyrighted Capcom assets, game binaries (`code.bin`), ROMs, or proprietary compiler binaries (`armcc`). Contributors must supply their own legally dumped MHXX v1.4.0 `code.bin` and toolchain locally.

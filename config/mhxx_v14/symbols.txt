@@ -1,0 +1,13 @@
+# MHXX v1.4.0 (CTR-P-AGQJ, Rabbit_R) — Verified Symbol Table
+# Format: <name> = <section>:<vaddr>; // type:<function|object> size:0x<hex>
+# Every address below is verified against code.bin SHA-256 6e1216036c60548394f1a9b8f8eecdb80f23948c604f180b05b0249e7997fa7b
+
+# --- Verified Functions (.text) ---
+sVillage__isHubUnlocked = .text:0x0017C294; // type:function size:0xDC
+sVillage__initVillage = .text:0x009D6560; // type:function size:0x42C
+sVillage__getVillageMovePos = .text:0x009DB9B4; // type:function size:0xDC
+sFlagChecker__checkFlag = .text:0x00B00458; // type:function size:0x28
+
+# --- Verified Globals / Tables (.rodata / .data) ---
+g_WorldMapPanelVillageTable = .rodata:0x00C6850C; // type:object size:0x8
+g_FlagCheckerSingletonPtr = .data:0x00D3FB30; // type:object size:0x4

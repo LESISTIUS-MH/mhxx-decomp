@@ -1,0 +1,62 @@
+{
+  "$schema": "https://raw.githubusercontent.com/encounter/objdiff/main/config.schema.json",
+  "min_version": "2.0.0",
+  "build_target": false,
+  "build_base": false,
+  "progress_categories": [
+    {
+      "id": "game",
+      "name": "Game (MHXX)"
+    },
+    {
+      "id": "mt",
+      "name": "MT Framework"
+    },
+    {
+      "id": "sdk",
+      "name": "Nintendo CTR SDK"
+    }
+  ],
+  "units": [
+    {
+      "name": "game/flag/sFlagChecker",
+      "target_path": "build/mhxx_v14/target/game/flag/sFlagChecker.o",
+      "metadata": {
+        "progress_categories": [
+          "game"
+        ],
+        "source_path": "src/game/flag/sFlagChecker.cpp"
+      }
+    },
+    {
+      "name": "game/village/isHubUnlocked",
+      "target_path": "build/mhxx_v14/target/game/village/isHubUnlocked.o",
+      "metadata": {
+        "progress_categories": [
+          "game"
+        ],
+        "source_path": "src/game/village/isHubUnlocked.cpp"
+      }
+    },
+    {
+      "name": "game/village/sVillage_init",
+      "target_path": "build/mhxx_v14/target/game/village/sVillage_init.o",
+      "metadata": {
+        "progress_categories": [
+          "game"
+        ],
+        "source_path": "src/game/village/sVillage_init.cpp"
+      }
+    },
+    {
+      "name": "game/village/sVillage_movePos",
+      "target_path": "build/mhxx_v14/target/game/village/sVillage_movePos.o",
+      "metadata": {
+        "progress_categories": [
+          "game"
+        ],
+        "source_path": "src/game/village/sVillage_movePos.cpp"
+      }
+    }
+  ]
+}

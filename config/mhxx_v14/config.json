@@ -1,0 +1,74 @@
+{
+  "version": "mhxx_v14",
+  "game": "Monster Hunter XX (3DS, JP, Update v1.4.0)",
+  "title_id": "0004000000197100",
+  "update_title_id": "0004000E00197100",
+  "exheader_codename": "Rabbit_R",
+  "sdk": "CTR_SDK-11_5",
+  "compiler": "ARMCC 4.1",
+  "arch": "arm",
+  "endian": "little",
+  "code_size": 13045760,
+  "code_sha256": "6e1216036c60548394f1a9b8f8eecdb80f23948c604f180b05b0249e7997fa7b",
+  "sections": {
+    ".text": {
+      "vaddr": "0x00100000",
+      "file_offset": "0x00000000",
+      "size": "0x00AF2438",
+      "pages": 2803
+    },
+    ".rodata": {
+      "vaddr": "0x00BF3000",
+      "file_offset": "0x00AF3000",
+      "size": "0x0013EF64",
+      "pages": 319
+    },
+    ".data": {
+      "vaddr": "0x00D32000",
+      "file_offset": "0x00C32000",
+      "size": "0x0003ECA8",
+      "pages": 63
+    },
+    ".bss": {
+      "vaddr": "0x00D71000",
+      "file_offset": null,
+      "size": "0x00072624",
+      "pages": 0
+    }
+  },
+  "progress_categories": [
+    { "id": "game", "name": "Game (MHXX)" },
+    { "id": "mt", "name": "MT Framework" },
+    { "id": "sdk", "name": "Nintendo CTR SDK" }
+  ],
+  "units": [
+    {
+      "name": "game/flag/sFlagChecker",
+      "category": "game",
+      "src": "src/game/flag/sFlagChecker.cpp",
+      "text_start": "0x00B00458",
+      "text_end": "0x00B00480"
+    },
+    {
+      "name": "game/village/isHubUnlocked",
+      "category": "game",
+      "src": "src/game/village/isHubUnlocked.cpp",
+      "text_start": "0x0017C294",
+      "text_end": "0x0017C370"
+    },
+    {
+      "name": "game/village/sVillage_init",
+      "category": "game",
+      "src": "src/game/village/sVillage_init.cpp",
+      "text_start": "0x009D6560",
+      "text_end": "0x009D698C"
+    },
+    {
+      "name": "game/village/sVillage_movePos",
+      "category": "game",
+      "src": "src/game/village/sVillage_movePos.cpp",
+      "text_start": "0x009DB9B4",
+      "text_end": "0x009DBA90"
+    }
+  ]
+}
